@@ -172,4 +172,11 @@
     .three-col{grid-template-columns:1fr}
     .art.triptych .tri{gap:6px}
   }
-  .deep img{object-position:50% 18%}
+
+  /* v4: show the whole artwork, matted, never cropped */
+  .deep img{aspect-ratio:4/3;object-fit:contain;object-position:50% 50%;padding:16px;box-sizing:border-box;background:#efe8dc}
+  .deep.three img{aspect-ratio:1/1}
+  .deep a.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .deep a.wide img{aspect-ratio:4/5;height:100%}
+  .deep a.wide div{padding:24px 28px}
+  @media (max-width:600px){.deep a.wide{display:flex}.deep a.wide img{aspect-ratio:4/3;height:auto}}
