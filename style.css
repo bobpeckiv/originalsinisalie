@@ -183,3 +183,4 @@
   .sources{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--soft);padding-left:18px;margin:12px 0 0}
   .sources li{margin-bottom:8px}
   .sources a{color:inherit}
+  main.body section h3{margin-top:26px}
