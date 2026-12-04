@@ -180,3 +180,6 @@
   .deep a.wide img{aspect-ratio:4/5;height:100%}
   .deep a.wide div{padding:24px 28px}
   @media (max-width:600px){.deep a.wide{display:flex}.deep a.wide img{aspect-ratio:4/3;height:auto}}
+  .sources{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--soft);padding-left:18px;margin:12px 0 0}
+  .sources li{margin-bottom:8px}
+  .sources a{color:inherit}
