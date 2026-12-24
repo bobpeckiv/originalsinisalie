@@ -90,6 +90,7 @@
   /* v2: site nav + deep pages */
   .top nav{display:flex;gap:16px;flex-wrap:wrap;font-weight:700}
   .top nav a{color:var(--soft)}
+  .social .about{display:none}
   .top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
   .crumb{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--soft);margin:22px 0 0}
   .crumb a{color:var(--soft);text-decoration:none}
@@ -146,16 +147,12 @@
   .poem{margin:20px 0;padding:22px 24px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
   @media (max-width:600px){
     .pair,.deep{grid-template-columns:1fr}
-    .top nav{gap:12px;font-size:13px}
     .steps>li{padding-left:52px}
   }
 
   .deep.three{grid-template-columns:1fr 1fr 1fr}
   .deep.three img{aspect-ratio:4/3}
   @media (max-width:600px){
-    .top{flex-wrap:wrap}
-    .top>a{flex:1 0 100%}
-    .top nav{margin-top:6px}
     .short{font-size:18px;padding:18px 18px}
     .deep.three{grid-template-columns:1fr}
   }
@@ -342,4 +339,17 @@
     .toc>ul{display:block}
     .toc>ul>li{margin-bottom:16px}
     .toc ul ul{border-left:2px solid var(--line);padding-left:12px;margin-top:4px}
+  }
+
+  /* small screens: the menu stays on one line, and About moves to the footer */
+  @media (max-width:720px){
+    .top{flex-wrap:wrap}
+    .top>a{flex:1 0 100%}
+    .top nav{margin-top:6px;gap:clamp(9px,2.7vw,12px);font-size:clamp(11.5px,3.2vw,13px);letter-spacing:0}
+    .top nav .about{display:none}
+    .social .about{display:inline}
+  }
+  @media (max-width:359px){
+    .top nav{font-size:12px}
+    .top nav .nav-rest{display:none}
   }
