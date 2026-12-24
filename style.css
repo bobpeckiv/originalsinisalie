@@ -293,3 +293,14 @@
     .wall p{font-size:15px}
     .home .feature{padding:30px 22px;margin-top:44px}
   }
+
+  /* glossary */
+  .gloss{margin:0}
+  .gloss>div{padding:18px 0;border-top:1px solid var(--line);scroll-margin-top:12px}
+  .gloss>div:first-child{border-top:0}
+  .gloss dt{font-family:var(--sans);font-weight:700;font-size:18px;line-height:1.3;margin-bottom:4px}
+  .gloss dd{margin:0}
+  .gloss .ch{display:block;margin-top:6px;font-family:var(--sans);font-size:13px;color:var(--soft)}
+  .jump{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 10px -8px;font-family:var(--sans);font-weight:700;font-size:15px}
+  .jump a{min-width:32px;padding:4px 8px;text-align:center;text-decoration:none}
+  .jump a:hover{text-decoration:underline}
