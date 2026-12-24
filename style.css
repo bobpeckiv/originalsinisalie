@@ -259,7 +259,8 @@
   .plain li{padding:16px 0;border-top:1px solid var(--line)}
   .plain p{margin:0;color:var(--soft);font-size:17px}
   .home .film{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
-  .film .stills{display:grid;gap:12px}
+  .film .stills{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .film .poster{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 22px 50px -26px rgba(40,30,60,.55)}
   .film .stills img{display:block;width:100%;height:auto;border-radius:6px}
   .shelf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
   .home .feature{margin-top:64px;padding:40px}
