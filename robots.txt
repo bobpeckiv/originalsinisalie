@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://originalsinisalie.com/sitemap.xml
